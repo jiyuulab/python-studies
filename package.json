@@ -1,0 +1,8 @@
+{
+  "name": "my-works-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
