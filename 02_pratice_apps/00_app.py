@@ -1,5 +1,5 @@
 
-name = input('type anything: \n')
+name = input('type anything!: \n')
 print(name)
 
 
