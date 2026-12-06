@@ -1,5 +1,5 @@
 
-myNumber = input('type your name\n')
+myNumber = input('type your name!\n')
 print(myNumber)
 
 x = 0
